@@ -1,6 +1,6 @@
-<p align="left">
+<!-- <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&size=28&pause=1200&color=9B6DFF&width=800&lines=Hi%2C+I'm+Aishwarya+Y+K+👋;AI+%26+Data+Science+Undergraduate;Aspiring+AI+Engineer+%26+ML+Specialist" />
-</p>
+</p> -->
 
 ---
 
