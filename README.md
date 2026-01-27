@@ -36,8 +36,7 @@ I enjoy working across **AI/ML, Deep Learning, NLP, and Software Development**, 
 
 #### 🤖 AI Tools
 ![AI Tools](https://skillicons.dev/icons?i=openai)
-**ChatGPT · Gemini · Claude · Copilot · HuggingFace**
-
+. ChatGPT · Gemini · Claude · Copilot · HuggingFace . Cursor
 
 ---
 
