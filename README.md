@@ -1,90 +1,37 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=30&pause=1200&color=7F3ACE&center=true&vCenter=true&width=900&lines=Hi+👋+I'm+Aishwarya+Y+K;AI+%26+Data+Science+Undergraduate;Aspiring+AI+Engineer+%26+ML+Specialist;Building+Intelligent+Real-World+Solutions" />
-</p>
+# Hi, I'm Aishwarya 👋 👩‍💻
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Aishu-yk&label=Profile%20Views&color=7F3ACE&style=flat" />
-</p>
+![Aishwarya's Banner](REPLACE_WITH_YOUR_IMAGE_LINK)
 
-## 👩‍💻 About Me
+[cite_start]I am an **Engineering student** specializing in **Artificial Intelligence & Data Science**[cite: 3]. [cite_start]I am passionate about building technology that solves real-world problems through structured logic and machine learning[cite: 4, 5].
 
-🎓 **B.Tech – Artificial Intelligence & Data Science** (2023–2027)  
-🏫 Kalaignar Karunanidhi Institute of Technology, Coimbatore  
-📊 **CGPA:** 9.05 / 10  
+- [cite_start]🤖 **Currently Pursuing:** B.Tech in AI & Data Science at Kalaignar Karunanidhi Institute of Technology (CGPA: 9.05)[cite: 7].
+- [cite_start]💡 **Innovation:** Developer of **SkillSynapse** (AI Resume Analyzer) and **Signify** (Sign Language Translator)[cite: 18, 21].
+- [cite_start]🏆 **Problem Solver:** Active on **CodeChef** (Rating: 1387) and **LeetCode** (150+ days streak)[cite: 37, 38].
+- [cite_start]🤝 **Community:** I enjoy guiding juniors on technical tools and participating in hackathons[cite: 44, 45].
 
-💡 I am a motivated and adaptable engineering student with strong foundations in:
-- Artificial Intelligence & Machine Learning
-- Deep Learning & NLP
-- Software and Web Development
+---
 
-🚀 Passionate about building impactful AI-driven solutions and continuously upgrading my technical skills.
+### Find me around the web 🌎:
 
-## 🛠️ Technologies & Tools
+* **Learning in public on** [LinkedIn](https://linkedin.com/in/aishwarya-y-k) 💼
+* **Solving problems on** [LeetCode](https://leetcode.com/u/Aishu-yk/) 🧩
+* **Exploring code on** [GitHub](https://github.com/Aishu-yk) 🚀
+* **Get in touch:** [aishwaryayk81@gmail.com](mailto:aishwaryayk81@gmail.com) ✉️
 
-### 💻 Programming Languages
-![Programming](https://skillicons.dev/icons?i=python,java,c,sql,javascript)
+---
 
-### 🌐 Web Development
-![Web](https://skillicons.dev/icons?i=html,css,js,react)
+### Technical Toolkit 🛠️:
 
-### 🤖 AI / ML
-Machine Learning • CNN • NLP • Model Evaluation
+| Category | Skills |
+| :--- | :--- |
+| **Programming** | [cite_start]Python, Java, C, SQL, JavaScript [cite: 28] |
+| **Development** | [cite_start]HTML, CSS, React, Full-Stack Logic [cite: 29] |
+| **AI/ML** | [cite_start]NLP, CNN, Model Evaluation, ML Pipelines [cite: 30] |
+| **Tools** | [cite_start]Git, GitHub, VS Code, Jupyter, Hugging Face [cite: 30, 31] |
 
-### 🧰 Tools & Platforms
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,jupyter)
+---
 
-### 🧠 AI Tools
-ChatGPT • Gemini • Claude • Copilot • HuggingFace
-
-
-## 🚀 Featured Projects
-
-🔹 **SkillSynapse – AI Resume Analyzer & Skill Matcher**  
-*NLP • ML • Python*  
-→ Resume parsing, keyword extraction, and job–skill matching
-
-🔹 **Signify – AI-Based Sign Language Translator**  
-*Deep Learning • CNN • Computer Vision*  
-→ Real-time gesture-to-text translation system
-
-🔹 **Anti-Procrastinator Desktop App**  
-*Python • Tkinter*  
-→ Focus timer and website-blocking productivity tool
-
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aishu-yk&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aishu-yk&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aishu-yk&layout=compact&theme=tokyonight" />
-</p>
-
-## 🏆 Achievements & Competitive Programming
-
-🏅 **CodeChef** Rating: 1387 (Highest 1400)  
-🥇 Contest Contender – Gold | Problem Solver – Gold  
-
-🏅 **LeetCode** Rating: 1521  
-🔥 50 Days & 100 Days Badges  
-
-👩‍💻 Hackathons & Events:
-- Women’s Hackathon
-- Innovators Conclave – BITS Pilani
-
-## 🌐 Connect With Me
-
-📍 Coimbatore, Tamil Nadu  
-📧 Email: aishwaryayk81@gmail.com  
-💼 LinkedIn: https://www.linkedin.com/in/aishwarya-y-k  
-💻 GitHub: https://github.com/Aishu-yk
-
-![snake animation](https://github.com/Aishu-yk/Aishu-yk/blob/output/github-contribution-grid-snake.svg)
-
-
+### Recent Highlights ✨
+* [cite_start]🎖️ **Champion Badge** on Salesforce Trailhead (AgentBlazer)[cite: 41].
+* [cite_start]🎓 **20+ Certifications** in AI, ML, and Data Science via Coursera and NPTEL[cite: 34, 35].
+* [cite_start]🚀 **Internship Experience** in Full-Stack Development and AI Pipelines[cite: 9, 13].
